@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+~$*.docx
+
+# kept on my computer only: the report is submitted separately,
+# the rest are working files
+docs/Project_Report.docx
+docs/screenshots/
+docs/results/
+scripts/build_report_docx.py
